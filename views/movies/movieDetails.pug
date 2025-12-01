@@ -1,0 +1,35 @@
+extends ../layout
+
+block content
+  h1= movie.title
+
+  p 
+    strong Release Year: 
+    |  #{movie.year}
+
+  p 
+    strong Genres: 
+    |  #{movie.genres.join(", ")}
+
+  p 
+    strong Description: 
+    |  #{movie.description}
+
+  p 
+    strong Rating: 
+    |  #{movie.rating}/10
+
+  
+  button(onclick=`goToRecipe('${movie._id}')`) View Movie Recipe
+
+  p
+    strong Added by:
+    |  #{movie.createdBy.username}
+
+  // Edit + Delete buttons only for owner
+  if user && movie.createdBy._id.toString() === user._id.toString()
+    a.button(href=`/movies/${movie._id}/edit`) Edit Movie
+
+    form(action=`/movies/${movie._id}/delete?_method=DELETE` method="POST")
+      button(type="submit" style="margin-top:8px; background:red; color:white;") Delete Movie
+

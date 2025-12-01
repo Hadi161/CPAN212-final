@@ -1,0 +1,34 @@
+extends ../layout
+
+block content
+  h1 Add New Movie
+
+  
+  if errors
+    ul
+      each err in errors
+        li(style="color:red")= err
+
+  form(action="/movies/add" method="POST")
+    div
+      label(for="title") Title
+      input(type="text" name="title" id="title" value=title)
+
+    div
+      label(for="year") Year
+      input(type="number" name="year" id="year" value=year)
+
+    div
+      label(for="genres") Genres
+      input(type="text" name="genres" id="genres" placeholder="Action, Drama" value=genres)
+
+    div
+      label(for="description") Description
+      textarea(name="description" id="description")= description
+
+    div
+      label(for="rating") Rating
+      input(type="number" name="rating" id="rating" min="0" max="10" step="0.1" value=rating)
+
+    button(type="submit") Add Movie
+

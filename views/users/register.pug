@@ -1,0 +1,33 @@
+extends ../layout 
+block content
+  h1 Register
+  p Create a new account for this application. 
+
+  // Display errors
+  if errors
+    ul.error-messages
+      each err in errors
+        li(style="color:red")= err
+
+  form(action="/register" method="POST")
+    div
+      label(for="username") Username
+      input(type="text" name="username" id="username" value=username)
+
+    div
+      label(for="email") Email
+      input(type="email" name="email" id="email" value=email)
+
+    div
+      label(for="password") Password
+      input(type="password" name="password" id="password")
+
+    div
+      label(for="confirmPassword") Confirm Password
+      input(type="password" name="confirmPassword" id="confirmPassword")
+
+    button(type="submit") Register
+
+  p
+    | Already have an account?
+    a(href="/login") Login here

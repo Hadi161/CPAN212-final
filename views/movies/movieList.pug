@@ -1,0 +1,16 @@
+extends ../layout
+
+block content
+  h1 Movies
+
+  if movies.length === 0
+    p No movies have been added as of now.
+
+  ul
+    each movie in movies
+      li
+        h3 
+          a(href=`/movies/${movie._id}`)= movie.title
+        p Genre: #{movie.genres.join(", ")}
+        p Rating: #{movie.rating}/10
+        p Added by: #{movie.createdBy.username}

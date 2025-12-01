@@ -1,0 +1,122 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Page base */
+body {
+  font-family: Arial, sans-serif;
+  background: lightgray;
+  padding: 20px;
+  color: black;
+}
+
+/* Header + Navigation */
+header {
+  background: black;
+  padding: 15px;
+  margin-bottom: 20px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 10px;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  padding: 6px 10px;
+}
+
+nav ul li a:hover {
+  background: gray;
+}
+
+/* Main container */
+main {
+  background: white;
+  padding: 20px;
+  border-radius: 4px;
+}
+
+/* Forms */
+form div {
+  margin-bottom: 12px;
+}
+
+label {
+  font-weight: bold;
+  display: block;
+  margin-bottom: 5px;
+}
+
+input, textarea, button {
+  width: 100%;
+  padding: 8px;
+  font-size: 1rem;
+}
+
+input, textarea {
+  border: 1px solid gray;
+  border-radius: 4px;
+}
+
+textarea {
+  min-height: 100px;
+}
+
+button {
+  width: auto;
+  background: black;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: dimgray;
+}
+
+/* Link styled as button */
+a.button {
+  display: inline-block;
+  padding: 8px 12px;
+  background: black;
+  color: white;
+  text-decoration: none;
+  border-radius: 4px;
+  margin-top: 10px;
+}
+
+a.button:hover {
+  background: dimgray;
+}
+
+/* Errors */
+.error-messages li,
+.error-message {
+  color: red;
+}
+
+/* Movie list */
+ul li {
+  margin-bottom: 12px;
+  padding: 10px;
+  background: white;
+  border: 1px solid darkgray;
+  border-radius: 4px;
+}
+
+h1 {
+  margin-bottom: 15px;
+}
+
+p {
+  margin-bottom: 8px;
+}

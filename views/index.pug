@@ -1,0 +1,18 @@
+extends layout
+
+block content
+  h1 Welcome to the Movie App
+  p A simple web application to browse, add, edit, and manage movies.
+
+  if user
+    p
+      | Logged in as 
+      strong= user.username
+
+    a.button(href="/movies") View Movies
+    a.button(href="/movies/add") Add New Movie
+
+  else
+    p Please log in or create an account to access more features of this application.
+    a.button(href="/login") Login
+    a.button(href="/register") Register

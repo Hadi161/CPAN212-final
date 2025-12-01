@@ -1,0 +1,36 @@
+doctype html 
+html
+  head
+    meta(charset="UTF-8")
+    meta(name="viewport", content="width=device-width, initial-scale=1.0")
+    title Movie Application
+    link(rel="stylesheet", href="/styles.css")
+
+  body
+    header
+      nav
+        ul
+          li
+            a(href="/") Home
+          li
+            a(href="/movies") Movies
+
+          if user
+            li
+              a(href="/movies/add") Add Movie
+            li
+              a(href="/logout") Logout
+          else
+            li
+              a(href="/login") Login
+            li
+              a(href="/register") Register
+
+    main
+      block content
+
+    
+
+    
+    script(src="/main.js")
+
